@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hogfiddle.baltajmn.dev/sitemap.xml
